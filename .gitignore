@@ -1,1 +1,15 @@
 
+# Ignore log files
+*.log
+
+# Ignore temp folder
+temp/
+
+# Python cache
+__pycach__/
+
+# Env folders 
+.env/ or venv/
+
+#VSCode settings 
+.vscode/
